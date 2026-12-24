@@ -70,7 +70,8 @@ Then open http://localhost:3000.
 
 ```
 app/
-  SpeedTest.jsx     The page: readout, speed trace, results
+  SpeedTest.jsx     The page: live number, results, connection details
+  wires.mjs         The animated ring of heating wires
   globals.css       All styles and the color palette
   icon.svg          Logo and favicon
   layout.js         Fonts and page metadata

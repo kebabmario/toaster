@@ -1,12 +1,14 @@
-import { Bricolage_Grotesque } from "next/font/google";
+import { Archivo } from "next/font/google";
 import "./globals.css";
 
-const font = Bricolage_Grotesque({ subsets: ["latin"], variable: "--font" });
+const font = Archivo({ subsets: ["latin"], axes: ["wdth"], variable: "--font" });
 
 export const metadata = {
   title: "Toaster — Internet speed test",
   description: "A fast, minimal internet speed test.",
 };
+
+export const viewport = { themeColor: "#0f1b3d" };
 
 export default function RootLayout({ children }) {
   return (
